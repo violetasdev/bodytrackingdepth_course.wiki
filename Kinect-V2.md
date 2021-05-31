@@ -32,4 +32,8 @@ The basic requirements to use the device connected to a computer are as follow:
 3. Select the option ___**Kinect Configuration Verifier**___
 4. Confirm in the last item of the verification, that you are receiving both the RGB and the depth streams
 
-## Links
+## Links (Updated 05.2021)
+* [Kinect for Windows SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
+* [Kinect for Windows Developer resources](https://developer.microsoft.com/en-us/windows/kinect/)
+* [Kinect Runtime 2.2](https://www.microsoft.com/en-us/download/details.aspx?id=57578)
+
