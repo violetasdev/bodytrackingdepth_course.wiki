@@ -20,7 +20,7 @@ The [recommended requirements](https://docs.microsoft.com/en-us/previous-version
 <img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/general/usb%20device%20manager.png" width=40%>
 
 
-3. The computer will recognize your device, and it will automatically install the drivers for your Kinect V2. 
+3. The computer will recognize your device, and it will automatically install the drivers for your Kinect V2. Check the links section in this page if you have trouble.
 4. Once the process is finished and the system confirms the installation of the device with the message “_Your device is ready,_”.
 5. Download the [Kinect for Windows SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561). You can alternatively search for it on the Internet as ___**Kinect SDK 2.0**___.
 
@@ -44,5 +44,5 @@ The [recommended requirements](https://docs.microsoft.com/en-us/previous-version
 ## Links (Updated 05.2021)
 * [Kinect for Windows SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
 * [Kinect for Windows Developer resources](https://developer.microsoft.com/en-us/windows/kinect/)
-* [Kinect Runtime 2.2](https://www.microsoft.com/en-us/download/details.aspx?id=57578)
+* [Kinect Runtime 2.2](https://www.microsoft.com/en-us/download/details.aspx?id=57578) (Drivers if your computer don't recognize the device automatically)
 
