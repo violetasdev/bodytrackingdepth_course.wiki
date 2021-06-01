@@ -36,10 +36,20 @@ The [recommended specifications](https://www.stereolabs.com/docs/installation/sp
 ## Testing configuration
 1. Connect the USB C cable to the camera and make sure you have secured the screws. The camera might not be recognized by the computer if they are not tight enough.
 2. Connect the cable to the computer using a USB 3.0 port. To verify which port your computer has, search for Device Manager in your Windows applications and check the Universal Serial Bus Controller menu.
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/general/usb%20device%20manager.png" width=40%>
+
 3. Search in the computer the Zed Diagnostic tool
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_browser.png">
+
 4. Open the Diagnostic Tool 
+
 5. Wait for the process to be finished
+
 6. If everything is fine, all boxes should be checked
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_verifier.png">
+
+7. Finally, check on the Zed Depth Viewer App the streams for the cameras and the depth map generated
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_streams.png">
 
 ## Links (Updated 05.2021)
 * [CUDA Toolkit 11.0 - Check Archive](https://developer.nvidia.com/cuda-toolkit-archive)
