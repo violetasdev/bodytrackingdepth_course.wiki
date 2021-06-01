@@ -15,10 +15,23 @@ The [recommended specifications](https://www.stereolabs.com/docs/installation/sp
 
 ## Basic Install
 1. Download the latest Zed Camera SDK. Check which CUDA version is the recommended one. To date (05.2021) the latest version for the Zed Camera SDK is 3.5 and it is **only compatible** with CUDA 11.0 and no other versions, e.i. CUDA 11.02 won't work! 
+
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_sdk_stereolabs.png" width=60%>
+
 2. Download your CUDA installation file according to the recommendation.
-2. Install the SDK per instructions of the installer. It will prompt a message if you don't have the adequate CUDA version installed. 
-3. Proceed if necessary to install CUDA. An NVIDIA window may ask you to update more drivers.
-4. Restart to computer to process the CUDA installation
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_cuda.png" width=60%>
+
+3. Install the SDK per instructions of the installer. It will prompt a message if you don't have the adequate CUDA version installed. It will only lead you to their website, so you have to install CUDA manually!!
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_install.png" width="40%">
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_cuda_require.png">
+
+4. Proceed to install CUDA. An NVIDIA window may ask you to update more drivers.
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_cuda_install.png">
+
+
+5. Restart to computer to process the CUDA installation
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Zed2i/zed_install_restart.png">
+
 
 ## Testing configuration
 1. Connect the USB C cable to the camera and make sure you have secured the screws. The camera might not be recognized by the computer if they are not tight enough.
