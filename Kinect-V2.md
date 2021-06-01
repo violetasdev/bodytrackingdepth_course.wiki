@@ -16,16 +16,30 @@ The [recommended requirements](https://docs.microsoft.com/en-us/previous-version
 ## Basic Install
 1. Connect the device properly to the adapter.
 2. Connect the adapter to the computer using a USB 3.0 port. To verify which port your computer has, search for Device Manager in your Windows applications and check the Universal Serial Bus Controller menu.
+
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/general/usb%20device%20manager.png" width=40%>
+
+
 3. The computer will recognize your device, and it will automatically install the drivers for your Kinect V2. 
 4. Once the process is finished and the system confirms the installation of the device with the message “_Your device is ready,_”.
 5. Download the [Kinect for Windows SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561). You can alternatively search for it on the Internet as ___**Kinect SDK 2.0**___.
+
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Kinectv2/kinect%20sdk.png" width=40%>
+
+
 6. Install the program.
 
 ## Testing configuration
 1. Search in the computer the SDK
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Kinectv2/kinect%20sdk%20explorer.png" width=40%>
+
 2. Open the SDK program. 
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Kinectv2/kinect%20sdk%20%20browser.png" width=40%>
+
 3. Select the option ___**Kinect Configuration Verifier**___
 4. Confirm in the last item of the verification, that you are receiving both the RGB and the depth streams
+
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Kinectv2/kinect_sdk_configuration.png" width=40%>
 
 ## Links (Updated 05.2021)
 * [Kinect for Windows SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
