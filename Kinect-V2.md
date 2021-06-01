@@ -1,18 +1,17 @@
 In this document, you will find the first steps in the configuration of your device. All the steps are being executed on a computer with **Windows 10 installed**. Remember to read the requirements for your device. 
 
 ## Requirements
-The recommended requirements to use the device connected to a computer are as follow:
+The [recommended requirements](https://docs.microsoft.com/en-us/previous-versions/windows/kinect/dn782036(v=ieb.10)?redirectedfrom=MSDN) to use the device connected to a computer are as follow:
 
 | Requirement          | Detail                                           |
 |:---------------------|:-------------------------------------------------|
 | **Operative system** | Windows 8.1 or higher                            |
-| **Development environment requirements** | Visual Studio 2013 or higher |
-| **Processor**        | Intel Core I7 3.1 GHz or higher                  |
+| **Processor**        | Intel Core I7 3.1 GHz or higher x64              |
 | **RAM**              | 4 GB                                             |
-| **Graphics driver**  |Graphics driver support for OpenGL 4.4 or DirectX 11.0 |
+| **Graphics driver**  | Graphics driver support for OpenGL 4.4 or DirectX 11.0 |
 | **Graphics card**    | NVIDIA GEFORCE GTX 1050 or equivalent            |
 | **USB connector**    | USB 3.0 port __this is very important__          |
-| **Additional**       |  Along with the device, you should use an **adapter for connecting the device directly to the PC** |
+| **Additional**       | Along with the device, you should use an **adapter for connecting the device directly to the PC** |
 
 ## Basic Install
 1. Connect the device properly to the adapter.
