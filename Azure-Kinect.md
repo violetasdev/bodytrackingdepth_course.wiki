@@ -19,6 +19,9 @@ The [recommended requirements](https://docs.microsoft.com/en-us/azure/kinect-dk/
 ## Basic Install
 1. Connect the USB-C cable to the camera.
 2. Connect the camera to the computer using a USB 3.0 port. To verify which port your computer has, search for Device Manager in your Windows applications and check the Universal Serial Bus Controller menu.
+<img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/general/usb%20device%20manager.png" width=40%>
+
+
 3. The computer will recognize your device, and it will automatically install the drivers for your Azure Kinect.
 4. Once the process is finished and the system confirms the installation of the device with the message “_Your device is ready,_”.
 5. Download the [Azure Kinect Sensor SDK](https://github.com/microsoft/Azure-Kinect-Sensor-SDK/blob/develop/docs/usage.md). You can alternatively search for it on the Internet as ___**Azure Kinect Sensor SDK**___.
