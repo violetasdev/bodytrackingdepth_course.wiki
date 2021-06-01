@@ -7,7 +7,6 @@ The [recommended specifications](https://www.stereolabs.com/docs/installation/sp
 | Requirement          | Detail                                           |
 |:---------------------|:-------------------------------------------------|
 | **Operative system** | Windows 10, Ubuntu 16.04, 18.04                  |
-| **Development environment requirements** | Visual Studio 2013 or higher |
 | **Processor**        | Quad-core 2,7GHz or faster                       |
 | **RAM**              | 8 GB                                             |
 | **Graphics driver**  | NVIDIA GPU with Compute Capabilities >3.0  - Support CUDA |
