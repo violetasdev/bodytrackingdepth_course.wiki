@@ -6,7 +6,6 @@ The basic requirements to use the device connected to a computer are as follow:
 | Requirement          | Detail                                           |
 |:---------------------|:-------------------------------------------------|
 | **Operative system** | Windows 8.1 or higher                            |
-| **Operative system** | Windows 8.1 or higher                            |
 | **Development environment requirements** | Visual Studio 2013 or higher |
 | **Processor**        | Intel Core I7 3.1 GHz or higher                  |
 | **RAM**              | 4 GB                                             |
