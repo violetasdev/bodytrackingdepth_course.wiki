@@ -41,7 +41,8 @@ The [recommended requirements](https://docs.microsoft.com/en-us/previous-version
 
 <img src="https://github.com/violetasdev/bodytrackingdepth_course/blob/master/wiki/Kinectv2/kinect_sdk_configuration.png" width=40%>
 
-## Links (Updated 05.2021)
+## Links (Updated 06.2021)
+* [Updated Tutorials 2021](https://github.com/violetasdev/bodytrackingdepth_course/tree/master/KinectV2/docs)
 * [Kinect for Windows SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
 * [Kinect for Windows Developer resources](https://developer.microsoft.com/en-us/windows/kinect/)
 * [Kinect Runtime 2.2](https://www.microsoft.com/en-us/download/details.aspx?id=57578) (Drivers if your computer don't recognize the device automatically)
