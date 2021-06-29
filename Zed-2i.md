@@ -55,3 +55,4 @@ The [recommended specifications](https://www.stereolabs.com/docs/installation/sp
 * [CUDA Toolkit 11.0 - Check Archive](https://developer.nvidia.com/cuda-toolkit-archive)
 * [Zed SDK Stereolabs](https://www.stereolabs.com/developers/release/)
 * [Zed Camera Documentation](https://www.stereolabs.com/docs/)
+* [Zed Camera Visual Samples](https://www.stereolabs.com/docs/opencv/python/)
