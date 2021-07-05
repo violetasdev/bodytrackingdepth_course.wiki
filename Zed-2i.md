@@ -56,3 +56,4 @@ The [recommended specifications](https://www.stereolabs.com/docs/installation/sp
 * [Zed SDK Stereolabs](https://www.stereolabs.com/developers/release/)
 * [Zed Camera Documentation](https://www.stereolabs.com/docs/)
 * [Zed Camera Visual Samples](https://www.stereolabs.com/docs/opencv/python/)
+* [Zed Camera Body Tracking Sample](https://github.com/stereolabs/zed-examples/tree/master/body%20tracking/python)
