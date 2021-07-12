@@ -55,5 +55,6 @@ The [recommended specifications](https://www.stereolabs.com/docs/installation/sp
 * [CUDA Toolkit 11.0 - Check Archive](https://developer.nvidia.com/cuda-toolkit-archive)
 * [Zed SDK Stereolabs](https://www.stereolabs.com/developers/release/)
 * [Zed Camera Documentation](https://www.stereolabs.com/docs/)
-* [Zed Camera Visual Samples](https://www.stereolabs.com/docs/opencv/python/)
-* [Zed Camera Body Tracking Sample](https://github.com/stereolabs/zed-examples/tree/master/body%20tracking/python)
+* [Zed Camera Visual Tutorials](https://www.stereolabs.com/docs/opencv/python/)
+* [Zed Camera Body Tracking Tutorial](https://github.com/stereolabs/zed-examples/tree/master/body%20tracking/python)
+* [Zed Camera Object Detection Tutorial](https://www.stereolabs.com/docs/object-detection/)
